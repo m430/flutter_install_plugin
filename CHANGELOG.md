@@ -1,3 +1,10 @@
+## 2.2.0
+
+* Updates the minimum supported SDK version to Flutter 3.44 / Dart 3.12.
+* Migrates Android build to built-in Kotlin (`kotlin { compilerOptions }`, no longer applies `kotlin-android`).
+* Modernizes Android Gradle config for AGP 9 (compileSdk 36, remove plugin-owned KGP classpath).
+* Replaces unused `legacy-support-v4` with `androidx.core:core-ktx` (FileProvider).
+
 ## 2.1.0
 
 * Support low version Android installation (tested 5, 6, 7, 8, 9, 10, 11, 12, 13, the version lower than 5 has not been tested, if there is any problem, please report to me)
